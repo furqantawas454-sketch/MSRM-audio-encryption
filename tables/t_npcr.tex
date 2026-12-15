@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Plaintext sensitivity: NSCR and UACI after a one-bit change in one random sample (mean of five trials).}\label{tab:npcr}
+\begin{tabular}{lrrrr}
+\toprule
+Clip & NSCR file (\%) & UACI file (\%) & NSCR frame (\%) & UACI frame (\%) \\
+\midrule
+SP1 & 99.9989 & 33.4093 & 100.0000 & 33.5742 \\
+SP1s & 99.9979 & 33.3353 & 100.0000 & 33.4521 \\
+SP2 & 99.9985 & 33.3235 & 100.0000 & 33.5117 \\
+SP3 & 99.9991 & 33.3649 & 100.0000 & 33.0799 \\
+MU1 & 99.9984 & 33.3215 & 100.0000 & 33.5326 \\
+MU2 & 99.9987 & 33.3235 & 100.0000 & 33.3928 \\
+MU3 & 99.9985 & 33.3489 & 99.9902 & 33.4960 \\
+EN1 & 99.9981 & 33.3164 & 100.0000 & 33.2691 \\
+EN2 & 99.9978 & 33.3470 & 99.9951 & 33.5092 \\
+EN3 & 99.9989 & 33.3597 & 100.0000 & 33.2954 \\
+EN4 & 99.9984 & 33.3167 & 100.0000 & 33.5520 \\
+EN5 & 99.9983 & 33.3460 & 100.0000 & 33.3174 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize File mode: whole cipher file. Streaming mode: the window that holds the changed sample, since windows are independent by design. Ideal values: 99.9985\% and 33.3338\%.}
+\end{table}

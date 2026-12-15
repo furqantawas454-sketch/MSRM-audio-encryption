@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Key sensitivity on clip SP1 when one bit of the key or nonce is flipped.}\label{tab:keysens}
+\begin{tabular}{lrrrr}
+\toprule
+Changed bit & NSCR (\%) & UACI (\%) & SNR wrong-key dec. (dB) & Corr. \\
+\midrule
+$K_0$, bit 0 & 99.9988 & 33.4450 & -13.96 & -0.0028 \\
+$K_5$, bit 9 & 99.9988 & 33.3211 & -13.95 & -0.0000 \\
+$K_{11}$, bit 15 & 99.9975 & 33.4073 & -13.96 & -0.0001 \\
+$K_{15}$, bit 7 & 99.9981 & 33.3197 & -13.93 & 0.0017 \\
+Nonce $N_3$, bit 4 & 99.9988 & 33.3243 & -13.95 & 0.0014 \\
+All 256 key bits (SP1s), min / mean & 99.9938 / 99.9985 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize NSCR and UACI compare the two cipher files. SNR and correlation refer to decrypting the original cipher with the changed key.}
+\end{table}

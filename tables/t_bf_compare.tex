@@ -1,0 +1,14 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Lifting butterfly against classic two-pass chained diffusion on one window.}\label{tab:bfcompare}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Diffusion & Depth & Enc. ($\mu$s) & Dec. ($\mu$s) & NSCR (\%) & NSCR min. (\%) & Error spread & Same diff. (\%) \\
+\midrule
+Lifting butterfly (this work) & 12 & 129.6 & 136.1 & 99.9937 & 99.6094 & 4096 & 0.5 \\
+Two-pass chained diffusion & 8,192 & 8.9 & 9.6 & 100.0000 & 100.0000 & 3.0 & 100.0 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize $L=4096$ values, 300 random one-bit changes. Depth: number of steps that must run one after another. Times: one core, mean of 2,000 runs. Error spread: wrong values after decrypting a window with one flipped cipher bit. Same diff.: share of 200 random windows and keys in which the input difference $+1$ at one position gives the most common output difference (modulo $2^{16}$).}
+\end{table}

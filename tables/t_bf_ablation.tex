@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Effect of each cipher step on one window of speech (clip SP1) and of silence.}\label{tab:bfablation}
+\begin{tabular}{lrrrr}
+\toprule
+Steps used & NSCR (\%) & UACI (\%) & Adj. corr. & Distinct values, silence \\
+\midrule
+Masking only & 0.0244 & 0.0000 & 0.0179 & 3,977 \\
+Permutation + masking & 0.0244 & 0.0000 & 0.0246 & 3,977 \\
+Butterfly + masking & 100.0000 & 33.2586 & 0.0186 & 3,960 \\
+Permutation + butterfly & 99.9963 & 33.3159 & 0.0031 & 3,957 \\
+Full cipher & 99.9961 & 33.4143 & -0.0149 & 3,960 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize One window of $L=4096$ values. NSCR and UACI: mean of 100 one-bit changes of the plain window (ideal 99.9985\% and 33.3338\%). Last column: distinct values among the 4,096 cipher values of a silent window.}
+\end{table}

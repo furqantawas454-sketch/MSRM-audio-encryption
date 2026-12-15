@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Cipher statistics for the special signals SG1--SG6 (44.1 kHz, 3 s, stereo).}\label{tab:special}
+\begin{tabular}{llrrrcr}
+\toprule
+Clip & Signal & $H_{16}$ & Adjacent corr. & L--R corr. & $\chi^2$ & NSCR, new nonce (\%) \\
+\midrule
+SG1 & Silence (all zeros) & 15.8084 & -0.0032 & -0.0001 & Pass & 99.9996 \\
+SG2 & 1 kHz sine, L = R & 15.8109 & 0.0006 & 0.0023 & Pass & 99.9977 \\
+SG3 & Linear chirp 50 Hz--15 kHz (R reversed) & 15.8087 & -0.0027 & 0.0053 & Pass & 99.9989 \\
+SG4 & 440 Hz square wave & 15.8105 & 0.0019 & 0.0003 & Pass & 99.9981 \\
+SG5 & Single impulse & 15.8083 & -0.0035 & 0.0001 & Pass & 99.9992 \\
+SG6 & White noise, identical channels & 15.8091 & 0.0047 & 0.0027 & Pass & 99.9989 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize A random signal of this length (264,600 samples) has mean 16-bit entropy 15.8098. The last column compares two nonces that differ in one bit.}
+\end{table}

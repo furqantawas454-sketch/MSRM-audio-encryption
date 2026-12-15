@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Dynamical and complexity measures of the 4D-MSRM and five well-known chaotic maps.}\label{tab:complexity}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Map & Dim. & $\lambda_{\max}$ & PLEs & SampEn & PE & SE & $C_0$ & $K$ \\
+\midrule
+Logistic, $r=4$ \cite{may1976} & 1 & 0.6932 & 1 & 0.6368 & 0.6782 & 0.9507 & 0.3419 & 0.9985 \\
+Sine, $\mu=1$ \cite{hua2015slmm} & 1 & 0.6885 & 1 & 0.6186 & 0.6661 & 0.9494 & 0.3662 & 0.9981 \\
+H\'enon, $(1.4,0.3)$ \cite{henon1976} & 2 & 0.4196 & 1 & 0.4426 & 0.6179 & 0.9143 & 0.7088 & 0.9986 \\
+2D-SLMM \cite{hua2015slmm} & 2 & 0.4635 & 2 & 0.7990 & 0.7201 & 0.9366 & 0.1430 & 0.9978 \\
+2D-LSCM \cite{hua2018lscm} & 2 & 1.3063 & 2 & 1.1985 & 0.9705 & 0.9485 & 0.3147 & 0.9985 \\
+4D-MSRM (this work) & 4 & 2.1147 & 3 & 1.9279 & 0.9988 & 0.9505 & 0.9617 & 0.9974 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize All values computed here with the same code on the first state variable. PLEs: number of positive Lyapunov exponents. SampEn: $m=2$, $r=0.2\sigma$, 2,000 points. PE: order 5. $K$: 0--1 test, median over 100 values of $c$ ($K\approx1$ means chaos).}
+\end{table}
