@@ -1,7 +1,8 @@
 # MSRM-LB: a memristive sine ring map and lifting-butterfly cipher for multichannel audio
 
-Code, test audio and results for the paper on the **4D discrete memristive sine ring map (4D-MSRM)** and the
-**MSRM-LB** audio cipher (Furqan Ahmad et al.). The paper title is not final yet.
+Code, test audio and results for the paper
+*"MSRM-LB: Real-Time Stereo Audio Encryption Using a Discrete Memristive Hyperchaotic Map and Chaotic Lifting Butterflies"* (Furqan Ahmad et al.),
+which introduces the **4D discrete memristive sine ring map (4D-MSRM)** and the **MSRM-LB** audio cipher.
 
 The map is
 
